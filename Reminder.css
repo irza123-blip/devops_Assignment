@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Protest+Guerrilla&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Protest Guerrilla', sans-serif;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    text-align: center;
+    width: 90%;
+    max-width: 400px;
+    background-color: #1a1a1a;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 0px 15px rgba(212, 43, 122, 0.5), 0px 0px 15px rgba(43, 206, 212, 0.5);
+}
+
+h1 {
+    font-size: 28px;
+    color: rgb(212, 43, 122);
+    margin-bottom: 20px;
+}
+
+label {
+    font-size: 18px;
+    margin-top: 10px;
+    display: block;
+    text-align: left;
+    margin-bottom: 5px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: none;
+    background-color: #333;
+    color: white;
+}
+
+input:focus {
+    outline: 2px solid rgb(212, 43, 122);
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background: linear-gradient(to right, rgb(43, 206, 212), rgb(212, 43, 122));
+    color: white;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: linear-gradient(to left, rgb(43, 206, 212), rgb(212, 43, 122));
+    transform: scale(1.05);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+.back-btn {
+    margin-top: 10px;
+    background-color: #333;
+    border: 2px solid white;
+    color: white;
+    font-size: 14px;
+}
+
+.back-btn:hover {
+    background: linear-gradient(to right, rgb(43, 206, 212), rgb(212, 43, 122));
+    color: white;
+}
+.reminder-list {
+    margin-top: 20px;
+    background-color: #333;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 2px 2px 10px rgba(212, 43, 122, 0.5), 2px 2px 10px rgba(43, 206, 212, 0.5);
+    color: white;
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.reminder-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px 0;
+    padding: 10px;
+    background-color: #444;
+    border-radius: 5px;
+}
+
+.reminder-item span {
+    flex-grow: 1;
+    margin-right: 10px;
+}
+
+.reminder-item button {
+    margin-left: 5px;
+    padding: 5px 10px;
+    font-size: 14px;
+    border-radius: 5px;
+    background: linear-gradient(to right, rgb(43, 206, 212), rgb(212, 43, 122));
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.reminder-item button:hover {
+    background: linear-gradient(to left, rgb(43, 206, 212), rgb(212, 43, 122));
+}

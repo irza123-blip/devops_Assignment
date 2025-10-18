@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Reminders</title>
+    <link rel="stylesheet" href="Reminder.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Manage Your Reminders</h1>
+        
+        <!-- Add Reminder Form -->
+        <form id="reminder-form" method="POST" action="Reminder.php">
+            <label for="message">Reminder Message:</label>
+            <input type="text" id="message" name="message" placeholder="Enter your reminder" required>
+            
+            <label for="time">Time (HH:MM):</label>
+            <input type="time" id="time" name="time" required>
+            
+            <button type="submit">Add Reminder</button>
+        </form>
+        
+      <!-- Reminder List -->
+      <div id="reminder-list">
+        <h2>Your Reminders</h2>
+        <ul>
+            <!-- Example reminder (static, replace with dynamic content) -->
+            <li>
+                <span>Meeting at 2:00 PM</span>
+                <button onclick="deleteReminder(this)" class="delete-btn">Delete</button>
+            </li>
+            <!-- Add dynamic reminders here -->
+        </ul>
+    </div>
+        
+        <button onclick="goBack()" class="back-btn">Back to Assistant</button>
+    </div>
+    <script>
+        // Go back function to redirect to main page
+        function goBack() {
+            window.location.href = 'main.html';
+        }
+
+         // Function to delete a reminder
+         function deleteReminder(button) {
+            const listItem = button.parentElement; // Get the parent <li> of the button
+            const reminderList = document.querySelector('#reminder-list ul');
+            reminderList.removeChild(listItem); // Remove the <li> from the list
+
+            // Optional: Send a request to server to delete it from backend
+            // Example: fetch('deleteReminder.php', { method: 'POST', body: JSON.stringify({ id: reminderId }) })
+        }
+    </script>
+</body>
+</html>

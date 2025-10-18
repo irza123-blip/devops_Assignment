@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eva,My virtual assistant</title>
+  <link rel="shortcut icon" href="logo.jpg" type="image/x-icon">
+  <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <img src="logo.jpg" alt="logo" id="logo">
+    <h1>I'm <span id="name">Eva</span>,Your <span id="va">Virtual Assistant</span></h1>
+    <img src="voice.gif" alt="voice" id="voice">
+    <button id="btn"><img src="mic.svg" alt="mic"><span id="content"> Click here for talk to me</span> </button>
+    
+    <button onclick="window.location.href='reminder.html'" class="assistant-btn">Set Reminder</button>
+
+    <!-- Logout Button -->
+    <button onclick="logout()" class="assistant-btn logout-btn">Logout</button>
+
+    <script>
+        // Logout function to redirect to signup page
+        function logout() {
+            window.location.href = 'Sign-up.html';
+        }
+    </script>
+    <script src="main.js"></script>
+</body>
+</html>
+
